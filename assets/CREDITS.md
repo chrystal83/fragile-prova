@@ -16,3 +16,4 @@ Registrazioni vere da [freesound.org](https://freesound.org), tagliate, livellat
 | `sounds/vetro_rotto_1.ogg` | [Hard Glass Break 2](https://freesound.org/s/861043/) | ElevatorFan2020 | CC0 |
 | `sounds/vetro_rotto_2.ogg` | [Hard Glass Break 3](https://freesound.org/s/861044/) | ElevatorFan2020 | CC0 |
 | `sounds/vetro_rotto_3.ogg` | [Glass.wav](https://freesound.org/s/538208/) (solo la prima rottura) | oldestmillennial | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| `sounds/vetro_rotto_4.ogg` … `vetro_rotto_7.ogg` | registrazione del 22/12/2026 in una vera vetreria (GDD §198) | autore del gioco | nostra |
